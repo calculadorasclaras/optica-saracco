@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Óptica Saracco | Anteojos y contactología en Av. Federico Lacroze 2332</title>
+<meta name="description" content="Empresa familiar dedicada al cuidado de la salud visual desde 1958, en Belgrano desde 1994. Anteojos recetados hechos en laboratorio propio, lentes de contacto, obras sociales y prepagas. Av. Federico Lacroze 2332.">
+<meta name="theme-color" content="#F4F7F5">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Óptica Saracco · Av. Federico Lacroze 2332">
+<meta property="og:description" content="Empresa familiar desde 1958. Laboratorio propio, contactología, obras sociales y prepagas. En Belgrano, a metros de Av. Cabildo.">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="apple-touch-icon" href="media/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=Zilla+Slab:wght@600;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Optician",
+  "name": "Óptica Saracco",
+  "description": "Empresa familiar dedicada al cuidado de la salud visual desde 1958, en Belgrano desde 1994. Laboratorio propio, anteojos recetados, anteojos de sol y lentes de contacto.",
+  "telephone": "+54 11 4772-5577",
+  "email": "saraccobelgrano@gmail.com",
+  "foundingDate": "1958",
+  "image": "media/recorrido-poster.jpg",
+  "logo": "media/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Federico Lacroze 2332",
+    "addressLocality": "Ciudad Autónoma de Buenos Aires",
+    "postalCode": "C1426CPV",
+    "addressCountry": "AR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -34.5692, "longitude": -58.4440 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "13:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/optica.saracco/", "https://www.facebook.com/saraccobelgrano/"]
+}
+</script>
+<style>
+/* Layout: una columna ancha de 1160px; el cartel de prueba visual es el único gesto fuerte, el resto es tipografía y líneas finas. */
+:root {
+  --paper: #F4F7F5;
+  --surface: #FFFFFF;
+  --ink: #10201D;
+  --ink-soft: #4B5C58;
+  --line: #D3DDD9;
+  --teal: #0C5B52;
+  --teal-deep: #0A2E2A;
+  --tint: #DDECE7;
+  --brass: #96701C;
+  --brass-light: #DDB863;
+  --on-dark: #EAF2EF;
+  --on-dark-soft: #A9C0BA;
+
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --slab: "Zilla Slab", Rockwell, "Courier New", serif;
+
+  --wrap: 1160px;
+  --gutter-l: max(20px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(20px, env(safe-area-inset-right, 0px));
+  --header-h: 68px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img, svg, iframe { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+
+.wrap {
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-left: var(--gutter-l);
+  padding-right: var(--gutter-r);
+}
+.skip {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--ink); color: var(--surface); padding: 10px 16px; border-radius: 6px;
+}
+.skip:focus { top: 12px; }
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6em;
+  min-height: 52px; padding: 0 1.5em;
+  font: 600 1rem/1 var(--body);
+  text-decoration: none; white-space: nowrap;
+  border-radius: 999px; border: 1.5px solid transparent;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;
+}
+.btn svg { width: 1.25em; height: 1.25em; flex: none; }
+.btn--primary { background: var(--teal); color: var(--surface); }
+.btn--primary:hover { background: var(--teal-deep); }
+.btn--ghost { border-color: var(--ink); color: var(--ink); }
+.btn--ghost:hover { background: var(--ink); color: var(--surface); }
+.btn--light { background: var(--surface); color: var(--teal-deep); }
+.btn--light:hover { background: var(--tint); }
+.btn:active { transform: translateY(1px); }
+.btn--sm { min-height: 42px; padding: 0 1.15em; font-size: 0.9375rem; }
+
+.link {
+  font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.22em;
+  text-decoration-color: var(--teal);
+}
+.link:hover { color: var(--teal); }
+
+/* ---------- Encabezado ---------- */
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.header__in { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-h); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
+.brand__logo { height: 38px; width: auto; display: block; }
+.footer .brand__logo { height: 32px; }
+.brand__name { font: 700 1.625rem/1 var(--display); letter-spacing: -0.035em; }
+.brand__tag { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+.nav { display: flex; align-items: center; gap: 28px; }
+.nav a:not(.btn) { font-size: 0.9375rem; font-weight: 500; text-decoration: none; color: var(--ink-soft); padding-block: 8px; }
+.nav a:not(.btn):hover { color: var(--ink); }
+
+/* ---------- Hero ---------- */
+.hero { padding-block: clamp(40px, 6vw, 84px) clamp(48px, 6vw, 80px); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero__place {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal);
+  margin-bottom: 22px;
+}
+.hero__place::before { content: ""; width: 28px; height: 2px; background: var(--brass); }
+.hero h1 { font-size: clamp(2.6rem, 6.2vw, 5rem); font-weight: 700; letter-spacing: -0.04em; line-height: 0.98; }
+.hero h1 em { font-style: normal; color: var(--teal); }
+.hero__lead { margin-top: 24px; max-width: 34em; font-size: clamp(1.0625rem, 1.5vw, 1.1875rem); color: var(--ink-soft); }
+.hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero__status { display: flex; align-items: center; gap: 10px; margin-top: 22px; font-size: 0.9375rem; color: var(--ink-soft); }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line); flex: none; }
+.dot.is-open { background: #1E9E6A; box-shadow: 0 0 0 4px rgba(30, 158, 106, .16); }
+.dot.is-closed { background: var(--brass); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 { animation: enfocar 1.1s cubic-bezier(.2, .7, .2, 1) both; }
+  @keyframes enfocar { from { filter: blur(12px); opacity: .35; } to { filter: blur(0); opacity: 1; } }
+}
+
+/* ---------- Cartel de prueba visual ---------- */
+.chart { min-width: 0; }
+.chart__sheet {
+  position: relative; overflow: hidden; container-type: inline-size;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 1px 0 var(--surface) inset, 0 30px 60px -36px rgba(10, 46, 42, .38);
+  touch-action: pan-y; cursor: default;
+}
+.chart__rows { padding: 7cqw 5cqw 6cqw; display: grid; gap: 2.2cqw; position: relative; z-index: 1; }
+.chart__rows--blur { position: absolute; inset: 0; z-index: 0; filter: blur(1.5cqw); opacity: .8; }
+.chart.is-live .chart__rows--sharp { clip-path: circle(21cqw at var(--lx, 50%) var(--ly, 30%)); background: var(--surface); }
+.chart__row { display: grid; grid-template-columns: 11cqw minmax(0, 1fr) 11cqw; align-items: center; }
+.chart__row b { font: 700 1em/1 var(--slab); display: flex; justify-content: center; gap: .42em; color: var(--ink); }
+.chart__row small { font: 500 max(2.3cqw, 10px)/1 var(--body); color: var(--ink-soft); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.chart__row small:last-child { text-align: right; }
+.chart__row:nth-child(1) { font-size: 21cqw; }
+.chart__row:nth-child(2) { font-size: 15cqw; }
+.chart__row:nth-child(3) { font-size: 11.5cqw; }
+.chart__row:nth-child(4) { font-size: 8.6cqw; }
+.chart__row:nth-child(6) { font-size: 6.6cqw; }
+.chart__row:nth-child(8) { font-size: 3.5cqw; }
+.chart__row:nth-child(8) b { gap: .5em; }
+.chart__bar { height: max(.9cqw, 3px); margin-inline: 11cqw; border-radius: 2px; background: var(--teal); }
+.chart__bar--brass { background: var(--brass-light); }
+.chart__lens {
+  display: none; position: absolute; left: 0; top: 0; z-index: 2; pointer-events: none;
+  width: 42cqw; height: 42cqw; border-radius: 50%;
+  transform: translate(calc(var(--lx, 50cqw) - 21cqw), calc(var(--ly, 30cqw) - 21cqw));
+  border: max(.9cqw, 3px) solid var(--ink);
+  background: radial-gradient(circle at 30% 24%, rgba(255, 255, 255, .7), rgba(221, 236, 231, .22) 42%, rgba(12, 91, 82, .1));
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .6) inset, 0 18px 30px -18px rgba(10, 46, 42, .55);
+}
+.chart.is-live .chart__lens { display: block; }
+.chart figcaption { margin-top: 14px; font-size: 0.875rem; color: var(--ink-soft); display: flex; gap: 8px; align-items: baseline; }
+.chart figcaption::before { content: ""; width: 14px; height: 1.5px; background: var(--brass); flex: none; transform: translateY(-4px); }
+
+/* ---------- Franja de datos ---------- */
+.facts { border-block: 1px solid var(--line); background: var(--surface); }
+.facts__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.fact { padding: 22px 24px; border-left: 1px solid var(--line); min-width: 0; }
+.fact:first-child { border-left: 0; padding-left: 0; }
+.fact dt { font-size: 0.75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+.fact dd { margin-top: 6px; font: 600 1.125rem/1.25 var(--display); letter-spacing: -0.01em; }
+.fact dd a { text-decoration: none; }
+.fact dd a:hover { color: var(--teal); }
+.stars { color: var(--brass); letter-spacing: 1px; font-size: .9em; }
+
+/* ---------- Secciones ---------- */
+.section { padding-block: clamp(64px, 9vw, 120px); }
+.section__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 64px; align-items: end; margin-bottom: clamp(32px, 5vw, 56px); }
+.section__head h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); }
+.section__head p { color: var(--ink-soft); max-width: 32em; }
+
+/* El local */
+.tour { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; }
+.tour figure { position: relative; overflow: hidden; border-radius: 12px; background: var(--tint); min-width: 0; }
+.tour img, .tour video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.tour figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
+  padding: 44px 18px 14px; color: #fff; font-size: 0.9375rem; font-weight: 500; line-height: 1.3;
+  background: linear-gradient(to top, rgba(8, 28, 25, .78), rgba(8, 28, 25, 0));
+}
+.t-video { grid-column: span 8; aspect-ratio: 3 / 2; }
+.t-tall { grid-column: span 4; }
+.t-wide { grid-column: span 8; aspect-ratio: 1800 / 823; }
+.t-half { grid-column: span 6; aspect-ratio: 2 / 1; }
+.tour__toggle {
+  position: absolute; right: 12px; top: 12px; z-index: 2; cursor: pointer;
+  width: 42px; height: 42px; border-radius: 50%; border: 0; display: grid; place-items: center;
+  background: rgba(8, 28, 25, .6); color: #fff; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.tour__toggle:hover { background: rgba(8, 28, 25, .85); }
+.tour__toggle svg { width: 16px; height: 16px; }
+.tour__toggle .i-play, .tour__toggle.is-paused .i-pause { display: none; }
+.tour__toggle.is-paused .i-play { display: block; }
+
+/* Productos */
+.goods { border-top: 1px solid var(--ink); }
+.good { display: grid; grid-template-columns: 150px minmax(0, 1fr) minmax(0, 0.9fr); gap: 24px 40px; align-items: center; padding-block: 34px; border-bottom: 1px solid var(--line); }
+.good__art { width: 132px; color: var(--teal); }
+.good h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.good p { margin-top: 10px; color: var(--ink-soft); max-width: 30em; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { font-size: 0.875rem; font-weight: 500; padding: 7px 14px; border-radius: 999px; background: var(--tint); color: var(--teal-deep); }
+
+/* Destacado: lentes de contacto */
+.feature { margin-top: clamp(44px, 6vw, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.feature__img { position: relative; overflow: hidden; border-radius: 14px; aspect-ratio: 4 / 3; background: var(--tint); }
+.feature__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature h3 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); }
+.feature p { margin-top: 16px; color: var(--ink-soft); max-width: 30em; }
+.feature .chips { margin-top: 20px; }
+.feature .btn { margin-top: 28px; }
+.feature--rev .feature__img { order: 2; }
+
+/* Selector de uso */
+.uso { background: var(--surface); border-block: 1px solid var(--line); }
+.uso__grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.uso h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); }
+.uso__intro { margin-top: 18px; color: var(--ink-soft); max-width: 28em; }
+.uso__tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.uso__tab {
+  font: 500 1rem/1 var(--body); color: var(--ink); background: transparent; cursor: pointer;
+  min-height: 46px; padding: 0 18px; border-radius: 999px; border: 1.5px solid var(--line);
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.uso__tab:hover { border-color: var(--ink); }
+.uso__tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.uso__panel { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: clamp(24px, 3.4vw, 40px); }
+.uso__kicker { font-size: 0.75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--teal); }
+.uso__panel h3 { margin-top: 10px; font-size: clamp(1.6rem, 3vw, 2.25rem); }
+.uso__panel > p { margin-top: 14px; color: var(--ink-soft); }
+.uso__list { margin-top: 22px; display: grid; gap: 12px; }
+.uso__list li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; }
+.uso__list svg { width: 20px; height: 20px; color: var(--teal); margin-top: 3px; }
+.uso__panel .btn { margin-top: 28px; }
+
+/* Filtros y fotocromáticos */
+.tints { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 5vw, 72px); border-top: 1px solid var(--ink); padding-top: 34px; }
+.tints h3 { font-size: clamp(1.4rem, 2.4vw, 1.75rem); }
+.tints__note { margin-top: 8px; color: var(--ink-soft); }
+.tint {
+  display: block; width: 56px; height: 56px; border-radius: 50%; border: 2.5px solid var(--ink);
+  background: radial-gradient(circle at 30% 24%, rgba(255, 255, 255, .85), rgba(255, 255, 255, 0) 46%), var(--c);
+}
+.tint--foto { background: radial-gradient(circle at 30% 24%, rgba(255, 255, 255, .85), rgba(255, 255, 255, 0) 46%), linear-gradient(115deg, #FFFFFF 6%, var(--c) 80%); }
+.tints__list { margin-top: 26px; display: grid; gap: 18px; }
+.tints__list li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; align-items: center; }
+.tints__list b { display: block; font: 600 1.125rem/1.25 var(--display); letter-spacing: -0.01em; }
+.tints__list span { color: var(--ink-soft); font-size: 1rem; }
+.tints__swatches { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 20px 28px; }
+.tints__swatches li { display: grid; justify-items: center; gap: 10px; font: 600 1rem/1 var(--display); }
+.filtros__cta { margin-top: 44px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; color: var(--ink-soft); }
+#local + #anteojos, #filtros + #como-es { padding-top: 0; }
+
+/* Pasos */
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--ink); }
+.step { padding: 28px 28px 8px 0; border-right: 1px solid var(--line); margin-right: 28px; }
+.step:last-child { border-right: 0; margin-right: 0; padding-right: 0; }
+.step__n { font: 700 3.25rem/1 var(--slab); color: var(--teal); }
+.step h3 { margin-top: 18px; font-size: 1.3125rem; letter-spacing: -0.01em; line-height: 1.2; }
+.step p { margin-top: 10px; color: var(--ink-soft); font-size: 1rem; }
+
+/* Cobertura */
+.cover { background: var(--tint); }
+.cover__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.cover h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); color: var(--teal-deep); }
+.cover p { margin-top: 18px; max-width: 32em; color: #2C4742; }
+.cover .btn { margin-top: 28px; }
+.cover__names { display: grid; gap: 0; border-top: 1px solid rgba(10, 46, 42, .28); }
+.cover__names li { padding-block: 20px; border-bottom: 1px solid rgba(10, 46, 42, .28); font: 700 clamp(1.75rem, 3.6vw, 2.75rem)/1 var(--display); letter-spacing: -0.03em; color: var(--teal-deep); }
+.cover__names li span { display: block; margin-top: 8px; font: 400 0.9375rem/1.4 var(--body); letter-spacing: 0; color: #2C4742; }
+
+/* Banda oscura */
+.dark { background: var(--teal-deep); color: var(--on-dark); }
+.dark__grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(36px, 6vw, 96px); align-items: start; }
+.rating__num { font: 700 clamp(5rem, 11vw, 8.5rem)/0.85 var(--display); letter-spacing: -0.05em; }
+.rating__stars { margin-top: 18px; font-size: 1.5rem; letter-spacing: 4px; color: var(--brass-light); }
+.rating p { margin-top: 12px; color: var(--on-dark-soft); max-width: 22em; }
+.rating .btn { margin-top: 26px; }
+.tips h2 { font-size: clamp(1.75rem, 3.6vw, 2.75rem); }
+.tips ul { margin-top: 28px; border-top: 1px solid rgba(234, 242, 239, .22); }
+.tips li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 16px; padding-block: 22px; border-bottom: 1px solid rgba(234, 242, 239, .22); font-size: 1.125rem; line-height: 1.45; }
+.tips svg { width: 26px; height: 26px; color: var(--brass-light); margin-top: 1px; }
+.tips__sign { margin-top: 20px; font-size: 0.9375rem; color: var(--on-dark-soft); }
+
+/* Visitanos */
+.visit__grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 64px); align-items: stretch; }
+.visit h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); }
+.visit__addr { margin-top: 20px; font: 600 clamp(1.375rem, 2.4vw, 1.75rem)/1.2 var(--display); letter-spacing: -0.02em; }
+.visit__how { margin-top: 10px; color: var(--ink-soft); }
+.info { margin-top: 30px; border-top: 1px solid var(--ink); }
+.info > div { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 16px; padding-block: 16px; border-bottom: 1px solid var(--line); }
+.info dt { font-size: 0.75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); padding-top: 5px; }
+.info dd { font-variant-numeric: tabular-nums; }
+.info dd a { font-weight: 600; text-decoration: none; }
+.info dd a:hover { color: var(--teal); }
+.hours { display: grid; gap: 4px; }
+.hours li { display: flex; justify-content: space-between; gap: 16px; }
+.hours li.is-today { font-weight: 600; }
+.hours li span:last-child { color: var(--ink-soft); }
+.hours li.is-today span:last-child { color: var(--ink); }
+.visit__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.map { min-height: 420px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--tint); }
+.map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; }
+
+/* Pie */
+.footer { border-top: 1px solid var(--line); padding-block: 36px; font-size: 0.9375rem; color: var(--ink-soft); }
+.footer__in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 32px; }
+.footer .brand__name { font-size: 1.375rem; color: var(--ink); }
+.footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.footer nav a { text-decoration: none; }
+.footer nav a:hover { color: var(--ink); }
+
+/* Barra fija en celular */
+.dock { display: none; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .nav a:not(.btn) { display: none; }
+  .hero__grid, .uso__grid, .cover__grid, .dark__grid, .visit__grid, .section__head { grid-template-columns: minmax(0, 1fr); }
+  .section__head { align-items: start; }
+  .tints { grid-template-columns: minmax(0, 1fr); }
+  .feature { grid-template-columns: minmax(0, 1fr); }
+  .feature--rev .feature__img { order: 0; }
+  .chart { max-width: 520px; }
+  .facts__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fact { padding: 18px 20px; }
+  .fact:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .fact:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .good { grid-template-columns: 96px minmax(0, 1fr); align-items: start; padding-block: 28px; }
+  .good__art { width: 88px; }
+  .good .chips { grid-column: 2; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 8px; }
+  .step:nth-child(2) { border-right: 0; margin-right: 0; padding-right: 0; }
+  .step:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 640px) {
+  :root { --header-h: 60px; }
+  body { font-size: 1rem; padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .brand__logo { height: 24px; }
+  .header__in { gap: 14px; }
+  .hero__cta .btn { flex: 1 1 100%; }
+  .tour { gap: 10px; }
+  .t-video, .t-wide, .t-half { grid-column: span 12; }
+  .t-tall { grid-column: span 12; aspect-ratio: 4 / 5; }
+  .t-half { aspect-ratio: 3 / 2; }
+  .good { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .good .chips { grid-column: 1; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .step, .step:nth-child(2) { border-right: 0; margin-right: 0; padding: 24px 0 20px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 12px; }
+  .step:first-child { border-top: 0; }
+  .step__n { grid-row: span 2; font-size: 2.75rem; }
+  .step h3 { margin-top: 4px; }
+  .info > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .info dt { padding-top: 0; }
+  .map, .map iframe { min-height: 320px; }
+  .dock {
+    display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    padding: 10px var(--gutter-r) calc(10px + env(safe-area-inset-bottom, 0px)) var(--gutter-l);
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+  }
+  .dock .btn { min-height: 50px; padding: 0 1em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .uso__tab { transition: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a class="brand" href="#inicio" aria-label="Óptica Saracco, inicio">
+      <img class="brand__logo" src="media/logo.png" alt="Óptica Saracco" width="1182" height="176">
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#local">El local</a>
+      <a href="#anteojos">Anteojos</a>
+      <a href="#cristales">Cristales</a>
+      <a href="#cobertura">Obras sociales</a>
+      <a href="#visitanos">Dónde estamos</a>
+      <a class="btn btn--primary btn--sm" data-wa="Hola, quiero hacer una consulta." href="https://wa.me/5491158960775">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="hero__place">Empresa familiar desde 1958 · Belgrano</p>
+        <h1>Tus anteojos, hechos <em>como corresponde.</em></h1>
+        <p class="hero__lead">Hacemos tus anteojos en nuestro laboratorio propio, bajo la prescripción de tu médico oftalmólogo. Atención personalizada, contactología, obras sociales y prepagas. En Av. Federico Lacroze 2332, a metros de Av. Cabildo.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" data-wa="Hola, quiero consultar por anteojos." href="https://wa.me/5491158960775">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            Consultar por WhatsApp
+          </a>
+          <a class="btn btn--ghost" href="#visitanos">Cómo llegar</a>
+        </div>
+        <p class="hero__status"><span class="dot" data-status-dot></span><span data-status-text>Lunes a viernes de 9:30 a 19 h · Sábados de 10 a 13 h</span></p>
+      </div>
+
+      <figure class="chart" id="cartel">
+        <div class="chart__sheet" role="img" aria-label="Cartel de prueba visual cuyas letras forman Saracco Belgrano, Lacroze 2332">
+          <div class="chart__rows chart__rows--sharp" aria-hidden="true">
+            <div class="chart__row"><small>20/200</small><b><span>S</span></b><small>1</small></div>
+            <div class="chart__row"><small>20/100</small><b><span>A</span><span>R</span></b><small>2</small></div>
+            <div class="chart__row"><small>20/70</small><b><span>A</span><span>C</span><span>C</span></b><small>3</small></div>
+            <div class="chart__row"><small>20/50</small><b><span>O</span><span>B</span><span>E</span><span>L</span></b><small>4</small></div>
+            <div class="chart__bar"></div>
+            <div class="chart__row"><small>20/40</small><b><span>G</span><span>R</span><span>A</span><span>N</span><span>O</span></b><small>5</small></div>
+            <div class="chart__bar chart__bar--brass"></div>
+            <div class="chart__row"><small>20/20</small><b><span>L</span><span>A</span><span>C</span><span>R</span><span>O</span><span>Z</span><span>E</span><span>&nbsp;</span><span>2</span><span>3</span><span>3</span><span>2</span></b><small>6</small></div>
+          </div>
+          <div class="chart__rows chart__rows--blur" aria-hidden="true"></div>
+          <div class="chart__lens" aria-hidden="true"></div>
+        </div>
+        <figcaption data-chart-caption>Leelo de arriba hacia abajo.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Datos -->
+  <section class="facts" aria-label="Datos del local">
+    <div class="wrap">
+      <dl class="facts__grid">
+        <div class="fact">
+          <dt>Opiniones en Google</dt>
+          <dd>4,7 <span class="stars" aria-hidden="true">★★★★★</span> · 168 reseñas</dd>
+        </div>
+        <div class="fact">
+          <dt>Coberturas</dt>
+          <dd>Obras sociales y prepagas</dd>
+        </div>
+        <div class="fact">
+          <dt>Dirección</dt>
+          <dd><a href="#visitanos">Av. Federico Lacroze 2332</a></dd>
+        </div>
+        <div class="fact">
+          <dt>Teléfono</dt>
+          <dd><a href="tel:+541147725577">011 4772-5577</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- El local -->
+  <section class="section" id="local">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Una empresa familiar, en Belgrano desde 1994.</h2>
+        <p>Óptica Saracco se dedica al cuidado de la salud visual desde 1958. Atención personalizada, laboratorio propio con máquinas de alta tecnología y gabinete de contactología.</p>
+      </div>
+      <div class="tour">
+        <figure class="t-video">
+          <video id="recorrido" autoplay muted loop playsinline preload="metadata" poster="media/recorrido-poster.jpg" aria-label="Recorrido por el local: frente sobre Av. Federico Lacroze, salón y exhibidores">
+            <source src="media/recorrido.mp4" type="video/mp4">
+          </video>
+          <button class="tour__toggle" type="button" id="recorrido-toggle" aria-label="Pausar el video" aria-controls="recorrido">
+            <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+            <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11a.7.7 0 0 0 1.1.6l8.2-5.5a.7.7 0 0 0 0-1.2L5.1 1.9A.7.7 0 0 0 4 2.5Z"/></svg>
+          </button>
+          <figcaption>Av. Federico Lacroze 2332, a metros de Av. Cabildo.</figcaption>
+        </figure>
+        <figure class="t-tall">
+          <img src="media/lensometro.jpg" alt="Frontofocómetro digital sobre el mostrador del taller" loading="lazy" width="1000" height="1562">
+          <figcaption>Frontofocómetro digital: medimos y verificamos la graduación de cada cristal.</figcaption>
+        </figure>
+        <figure class="t-wide">
+          <img src="media/armazones.jpg" alt="Pared de exhibidores iluminados con armazones de receta" loading="lazy" width="1800" height="823">
+          <figcaption>Armazones de acetato y para obras sociales, para hombre, mujer y niño.</figcaption>
+        </figure>
+        <figure class="t-tall">
+          <img src="media/detalle.jpg" alt="Detalle de un exhibidor con armazones metálicos y de acetato" loading="lazy" width="1200" height="1080">
+          <figcaption>Metal, acetato y diseños especiales.</figcaption>
+        </figure>
+        <figure class="t-half">
+          <img src="media/queratometro.jpg" alt="Queratómetro y sillón del gabinete de contactología" loading="lazy" width="1400" height="933">
+          <figcaption>Gabinete de contactología para adaptar tus lentes de contacto.</figcaption>
+        </figure>
+        <figure class="t-half">
+          <img src="media/sol.jpg" alt="Anteojos de sol de marco naranja en la vitrina" loading="lazy" width="1400" height="640">
+          <figcaption>Vitrina de anteojos de sol.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anteojos -->
+  <section class="section" id="anteojos">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Todo lo que necesitás para ver bien, en un solo local.</h2>
+        <p>Cada anteojo se hace bajo la prescripción de tu médico oftalmólogo, en nuestro laboratorio propio. Te mostramos las opciones y elegís con tranquilidad, sin apuro.</p>
+      </div>
+
+      <div class="goods">
+        <article class="good">
+          <svg class="good__art" viewBox="0 0 132 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="12" y="16" width="44" height="32" rx="13"/><rect x="76" y="16" width="44" height="32" rx="13"/>
+            <path d="M56 28c4-5 16-5 20 0M12 26 3 22M120 26l9-4"/>
+          </svg>
+          <div>
+            <h3>Anteojos recetados</h3>
+            <p>Cristales monofocales y multifocales, también para altas correcciones, hechos en nuestro laboratorio con máquinas de tallado convencional y digital.</p>
+          </div>
+          <ul class="chips" aria-label="Opciones">
+            <li>Monofocales</li><li>Multifocales</li><li>Altas correcciones</li><li>Tallado digital</li>
+          </ul>
+        </article>
+
+        <article class="good">
+          <svg class="good__art" viewBox="0 0 132 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 18h46v10c0 13-9 21-22 21S10 41 10 28Z" fill="currentColor" fill-opacity=".9"/><path d="M76 18h46v10c0 13-9 21-24 21S76 41 76 28Z" fill="currentColor" fill-opacity=".9"/>
+            <path d="M56 22c5-3 15-3 20 0M10 20 3 18M122 20l7-2"/>
+          </svg>
+          <div>
+            <h3>Anteojos de sol</h3>
+            <p>Lentes con filtro UV y polarizados que cortan el reflejo. Si usás aumento, también los hacemos con tu graduación.</p>
+          </div>
+          <ul class="chips" aria-label="Opciones">
+            <li>Filtro UV</li><li>Polarizados</li><li>Con graduación</li>
+          </ul>
+        </article>
+
+
+      </div>
+
+      <div class="feature" id="lentes-de-contacto">
+        <figure class="feature__img">
+          <img src="media/lentes-de-contacto.jpg" alt="Lente de contacto sobre la yema de un dedo, a punto de colocarse" loading="lazy" width="811" height="591">
+        </figure>
+        <div>
+          <h3>Lentes de contacto, adaptados con receta.</h3>
+          <p>Adaptamos lentes de contacto con receta médica, haciendo las pruebas y mediciones correspondientes en nuestro gabinete.</p>
+          <ul class="chips" aria-label="Qué incluye">
+            <li>Con receta médica</li><li>Pruebas</li><li>Mediciones</li>
+          </ul>
+          <a class="btn btn--primary" data-wa="Hola, quiero consultar por lentes de contacto." href="https://wa.me/5491158960775">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            Consultar por lentes de contacto
+          </a>
+        </div>
+      </div>
+
+      <div class="feature feature--rev" id="chicos">
+        <figure class="feature__img">
+          <img src="media/chicos.jpg" alt="Nene sonriente con anteojos frente a un cartel de prueba visual" loading="lazy" width="471" height="364">
+        </figure>
+        <div>
+          <h3>Anteojos para chicos, hechos para moverse.</h3>
+          <p>Armazones flexibles con apertura de 180°, que acompañan el movimiento sin deformarse, con ajuste a su medida.</p>
+          <ul class="chips" aria-label="Qué incluye">
+            <li>Flexibles 180°</li><li>Acetato</li><li>Ajuste a medida</li>
+          </ul>
+          <a class="btn btn--primary" data-wa="Hola, quiero consultar por anteojos para chicos." href="https://wa.me/5491158960775">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            Consultar por anteojos para chicos
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cristales según el uso -->
+  <section class="section uso" id="cristales">
+    <div class="wrap uso__grid">
+      <div>
+        <h2>¿Para qué los vas a usar?</h2>
+        <p class="uso__intro">El cristal correcto depende de tu receta y de tu día. Elegí un uso y mirá qué solemos recomendar.</p>
+        <div class="uso__tabs" role="tablist" aria-label="Uso de los anteojos">
+          <button class="uso__tab" role="tab" id="tab-lejos" aria-selected="true" aria-controls="uso-panel" data-uso="lejos">Ver de lejos</button>
+          <button class="uso__tab" role="tab" id="tab-cerca" aria-selected="false" aria-controls="uso-panel" data-uso="cerca" tabindex="-1">Leer de cerca</button>
+          <button class="uso__tab" role="tab" id="tab-todo" aria-selected="false" aria-controls="uso-panel" data-uso="todo" tabindex="-1">Lejos y cerca</button>
+          <button class="uso__tab" role="tab" id="tab-pantallas" aria-selected="false" aria-controls="uso-panel" data-uso="pantallas" tabindex="-1">Pantallas y oficina</button>
+          <button class="uso__tab" role="tab" id="tab-manejo" aria-selected="false" aria-controls="uso-panel" data-uso="manejo" tabindex="-1">Manejar</button>
+          <button class="uso__tab" role="tab" id="tab-sol" aria-selected="false" aria-controls="uso-panel" data-uso="sol" tabindex="-1">Sol y aire libre</button>
+          <button class="uso__tab" role="tab" id="tab-chicos" aria-selected="false" aria-controls="uso-panel" data-uso="chicos" tabindex="-1">Para chicos</button>
+        </div>
+      </div>
+
+      <div class="uso__panel" id="uso-panel" role="tabpanel" aria-labelledby="tab-lejos" aria-live="polite">
+        <p class="uso__kicker" data-uso-kicker>Solemos recomendar</p>
+        <h3 data-uso-title>Monofocales para lejos</h3>
+        <p data-uso-text>Corrigen miopía, hipermetropía y astigmatismo con una sola graduación en todo el cristal.</p>
+        <ul class="uso__list" data-uso-list>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Cristales orgánicos, livianos y resistentes.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Antirreflex para ver más nítido de noche y con luz artificial.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Cristales más delgados para graduaciones altas.</span></li>
+        </ul>
+        <a class="btn btn--primary" data-uso-cta data-wa="Hola, quiero consultar por anteojos para ver de lejos." href="https://wa.me/5491158960775">Consultar por estos cristales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filtros y fotocromáticos -->
+  <section class="section" id="filtros">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Filtros y fotocromáticos, en el color que necesitás.</h2>
+        <p>Trabajamos toda la línea de filtros de alta transmisión, con y sin corrección, y cristales fotocromáticos en distintas tonalidades.</p>
+      </div>
+      <div class="tints">
+        <div>
+          <h3>Filtros de alta transmisión</h3>
+          <p class="tints__note">Con y sin corrección.</p>
+          <ul class="tints__list">
+            <li><i class="tint" style="--c:#F3D325" aria-hidden="true"></i><div><b>Amarillo</b><span>Filtro intenso de luz azul.</span></div></li>
+            <li><i class="tint" style="--c:#F08B1E" aria-hidden="true"></i><div><b>Naranja</b><span>Máxima protección.</span></div></li>
+            <li><i class="tint" style="--c:#D5352C" aria-hidden="true"></i><div><b>Rojo</b><span>Relajación de la vista.</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Fotocromáticos de color</h3>
+          <p class="tints__note">Cristales que se oscurecen con el sol, en cuatro tonalidades.</p>
+          <ul class="tints__swatches">
+            <li><i class="tint tint--foto" style="--c:#4F93D2" aria-hidden="true"></i>Azul</li>
+            <li><i class="tint tint--foto" style="--c:#EC8FB0" aria-hidden="true"></i>Rosa</li>
+            <li><i class="tint tint--foto" style="--c:#F08B1E" aria-hidden="true"></i>Naranja</li>
+            <li><i class="tint tint--foto" style="--c:#F3D325" aria-hidden="true"></i>Amarillo</li>
+          </ul>
+        </div>
+      </div>
+      <div class="filtros__cta">
+        <a class="btn btn--primary" data-wa="Hola, quiero consultar por filtros y cristales fotocromáticos." href="https://wa.me/5491158960775">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+        <span>Esperamos atentos tu consulta.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo es -->
+  <section class="section" id="como-es">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Cómo es hacerte los anteojos acá.</h2>
+        <p>Cuatro pasos, todos en el local.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n" aria-hidden="true">1</span>
+          <h3>Traés tu receta</h3>
+          <p>La de tu oftalmólogo, en papel o en una foto. Si la cubre tu obra social, sumá la credencial.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">2</span>
+          <h3>Elegís el armazón</h3>
+          <p>Te probás los que quieras. Te decimos cuáles van con tu cara y con tu graduación.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">3</span>
+          <h3>Definimos los cristales</h3>
+          <p>Según para qué los usás: tipo de lente, material y tratamientos. Con el precio claro antes de encargar.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">4</span>
+          <h3>Los hacemos y los retirás</h3>
+          <p>Tallamos y calibramos los cristales en nuestro laboratorio. Te avisamos cuando están listos y los ajustamos a tu cara.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Cobertura -->
+  <section class="section cover" id="cobertura">
+    <div class="wrap cover__grid">
+      <div>
+        <h2>Trabajamos con obras sociales y prepagas.</h2>
+        <p>Tenemos armazones para obras sociales, para hombre, mujer y niño. Mandanos una foto de tu receta y de tu credencial por WhatsApp y te decimos qué te cubre y qué tenés que traer.</p>
+        <a class="btn btn--primary" data-wa="Hola, quiero consultar qué cubre mi obra social." href="https://wa.me/5491158960775">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          Consultar mi cobertura
+        </a>
+      </div>
+      <ul class="cover__names">
+        <li>PAMI<span>Anteojos para lejos y para cerca con tu orden.</span></li>
+        <li>IOMA<span>Consultanos por el programa vigente.</span></li>
+        <li>Obras sociales y prepagas<span>Decinos cuál tenés y lo vemos en el momento.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Opiniones y consejos -->
+  <section class="section dark" id="opiniones">
+    <div class="wrap dark__grid">
+      <div class="rating">
+        <p class="rating__num" aria-label="4,7 sobre 5">4,7</p>
+        <p class="rating__stars" aria-hidden="true">★★★★★</p>
+        <p>Promedio de 168 opiniones de clientes en Google.</p>
+        <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ptica+Saracco+Av.+Federico+Lacroze+2332+Buenos+Aires" target="_blank" rel="noopener">Leer las opiniones</a>
+      </div>
+      <div class="tips">
+        <h2>Tres cosas que les decimos a todos nuestros clientes.</h2>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>Visitá periódicamente a tu oftalmólogo, aunque sientas que ves bien.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><path d="M11 12c.6-.6 1.4-.6 2 0M3 12 2 9M21 12l1-3"/></svg><span>Hacé tus anteojos en ópticas habilitadas, con cristales oftálmicos de laboratorios especializados.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8c2 9 14 9 16 0"/><path d="M4 8c4-3 12-3 16 0"/></svg><span>No compres lentes de contacto sin receta ni sin pasar antes por el contactólogo.</span></li>
+        </ul>
+        <p class="tips__sign">Tu vista es uno de tus cinco sentidos. Cuidala, y cuidá la de tu familia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visitanos -->
+  <section class="section visit" id="visitanos">
+    <div class="wrap visit__grid">
+      <div>
+        <h2>Pasá por el local.</h2>
+        <p class="visit__addr">Av. Federico Lacroze 2332<br>Ciudad de Buenos Aires</p>
+        <p class="visit__how">A metros de Av. Cabildo y a unos 150 m de la estación Olleros del subte D.</p>
+
+        <dl class="info">
+          <div>
+            <dt>Horarios</dt>
+            <dd>
+              <ul class="hours">
+                <li data-days="1,2,3,4,5"><span>Lunes a viernes</span><span>9:30 a 19 h</span></li>
+                <li data-days="6"><span>Sábados</span><span>10 a 13 h</span></li>
+                <li data-days="0"><span>Domingos</span><span>Cerrado</span></li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Teléfono</dt>
+            <dd><a href="tel:+541147725577">011 4772-5577</a></dd>
+          </div>
+          <div>
+            <dt>WhatsApp</dt>
+            <dd><a data-wa="Hola, quiero hacer una consulta." href="https://wa.me/5491158960775">11 5896-0775</a></dd>
+          </div>
+          <div>
+            <dt>Mail</dt>
+            <dd><a href="mailto:saraccobelgrano@gmail.com">saraccobelgrano@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/optica.saracco/" target="_blank" rel="noopener">@optica.saracco</a></dd>
+          </div>
+        </dl>
+
+        <div class="visit__cta">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Federico+Lacroze+2332%2C+Buenos+Aires" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Cómo llegar
+          </a>
+          <a class="btn btn--ghost" href="tel:+541147725577">Llamar al local</a>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe title="Mapa: Óptica Saracco, Av. Federico Lacroze 2332" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Federico+Lacroze+2332%2C+C1426+Buenos+Aires&amp;z=16&amp;hl=es&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <img class="brand__logo" src="media/logo.png" alt="Óptica Saracco" width="1182" height="176" loading="lazy">
+    <span>Empresa familiar desde 1958 · Av. Federico Lacroze 2332, Belgrano, CABA · 011 4772-5577</span>
+    <nav aria-label="Enlaces">
+      <a href="https://www.instagram.com/optica.saracco/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/saraccobelgrano/" target="_blank" rel="noopener">Facebook</a>
+      <a href="mailto:saraccobelgrano@gmail.com">saraccobelgrano@gmail.com</a>
+      <a href="#inicio">Volver arriba</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn--primary" data-wa="Hola, quiero hacer una consulta." href="https://wa.me/5491158960775">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+    WhatsApp
+  </a>
+  <a class="btn btn--ghost" href="tel:+541147725577">Llamar</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---- Datos del local: cambiar acá si cambian ---- */
+  var WHATSAPP = '5491158960775';
+  // Minutos desde las 00:00. 0 = domingo ... 6 = sábado.
+  var HORARIOS = { 0: [], 1: [[570, 1140]], 2: [[570, 1140]], 3: [[570, 1140]], 4: [[570, 1140]], 5: [[570, 1140]], 6: [[600, 780]] };
+  var DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+
+  /* ---- Enlaces de WhatsApp con mensaje ---- */
+  function waUrl(texto) { return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto); }
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    a.href = waUrl(a.getAttribute('data-wa'));
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+
+  /* ---- Abierto / cerrado, en hora de Buenos Aires ---- */
+  function hora(min) { var h = Math.floor(min / 60), m = min % 60; return h + (m ? ':' + (m < 10 ? '0' + m : m) : '') + ' h'; }
+  function estado() {
+    var ahora;
+    try { ahora = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Argentina/Buenos_Aires' })); }
+    catch (e) { return; }
+    if (isNaN(ahora)) return;
+    var dia = ahora.getDay(), min = ahora.getHours() * 60 + ahora.getMinutes();
+    var dot = document.querySelector('[data-status-dot]'), txt = document.querySelector('[data-status-text]');
+    var abierto = null, i;
+    for (i = 0; i < HORARIOS[dia].length; i++) { if (min >= HORARIOS[dia][i][0] && min < HORARIOS[dia][i][1]) abierto = HORARIOS[dia][i]; }
+    if (abierto) {
+      dot.className = 'dot is-open';
+      txt.textContent = 'Abierto ahora · cerramos a las ' + hora(abierto[1]);
+    } else {
+      var cuando = '';
+      for (i = 0; i < 8 && !cuando; i++) {
+        var d = (dia + i) % 7;
+        for (var j = 0; j < HORARIOS[d].length; j++) {
+          if (i > 0 || HORARIOS[d][j][0] > min) {
+            cuando = (i === 0 ? 'hoy' : i === 1 ? 'mañana' : 'el ' + DIAS[d]) + ' a las ' + hora(HORARIOS[d][j][0]);
+            break;
+          }
+        }
+      }
+      dot.className = 'dot is-closed';
+      txt.textContent = 'Cerrado ahora · abrimos ' + cuando;
+    }
+    document.querySelectorAll('.hours li').forEach(function (li) {
+      li.classList.toggle('is-today', li.getAttribute('data-days').split(',').indexOf(String(dia)) !== -1);
+    });
+  }
+  estado();
+  setInterval(estado, 60000);
+
+  /* ---- Selector de uso ---- */
+  var USOS = {
+    lejos: {
+      titulo: 'Monofocales para lejos',
+      texto: 'Corrigen miopía, hipermetropía y astigmatismo con una sola graduación en todo el cristal.',
+      items: ['Cristales orgánicos, livianos y resistentes.', 'Antirreflex para ver más nítido de noche y con luz artificial.', 'Cristales para altas correcciones.'],
+      wa: 'Hola, quiero consultar por anteojos para ver de lejos.'
+    },
+    cerca: {
+      titulo: 'Monofocales para lectura',
+      texto: 'Para cuando empezás a alejar el celular o el libro para poder enfocar. Una graduación pensada para la distancia de lectura.',
+      items: ['Armazones cómodos para sacar y poner muchas veces por día.', 'Antirreflex para leer con luz artificial sin brillos.', 'Si también necesitás ver de lejos, mirá la opción multifocal.'],
+      wa: 'Hola, quiero consultar por anteojos para leer de cerca.'
+    },
+    todo: {
+      titulo: 'Multifocales',
+      texto: 'Un solo anteojo para lejos, distancia intermedia y cerca, sin línea visible en el cristal y sin tener que cambiar de anteojos.',
+      items: ['Tomamos las medidas con el armazón puesto para centrar bien el cristal.', 'Te explicamos cómo usarlos los primeros días hasta acostumbrarte.', 'Distintas gamas según cuánto campo visual necesitás.'],
+      wa: 'Hola, quiero consultar por anteojos multifocales.'
+    },
+    pantallas: {
+      titulo: 'Cristales con filtro de luz azul',
+      texto: 'Para jornadas largas frente a la computadora o el celular: filtran la luz azul de las pantallas y descansan la vista.',
+      items: ['Filtro amarillo, de filtrado intenso de luz azul.', 'Con o sin corrección.', 'Antirreflex para trabajar con luz artificial.'],
+      wa: 'Hola, quiero consultar por anteojos para pantallas y oficina.'
+    },
+    manejo: {
+      titulo: 'Cristales con antirreflex, y polarizados de día',
+      texto: 'De noche, el antirreflex reduce el encandilamiento de las luces de frente. De día, el polarizado corta el reflejo del asfalto y del capó.',
+      items: ['Antirreflex en tu anteojo de todos los días.', 'Polarizados con tu graduación para manejar con sol.', 'Fotocromáticos, también en tonalidades de color.'],
+      wa: 'Hola, quiero consultar por anteojos para manejar.'
+    },
+    sol: {
+      titulo: 'Polarizados con filtro UV',
+      texto: 'Protegen los ojos de la radiación ultravioleta y eliminan el reflejo en el agua, la arena y el pavimento.',
+      items: ['Todos nuestros anteojos de sol tienen filtro UV.', 'Polarizados para playa, pesca, ciclismo y ruta.', 'Con o sin graduación, en el armazón que elijas.'],
+      wa: 'Hola, quiero consultar por anteojos de sol.'
+    },
+    chicos: {
+      titulo: 'Cristales orgánicos en armazones resistentes',
+      texto: 'Los chicos necesitan anteojos livianos, que aguanten el recreo y no se muevan de lugar.',
+      items: ['Cristales orgánicos, más seguros ante golpes.', 'Armazones flexibles con apertura de 180°.', 'Ajustes en el local cada vez que haga falta.'],
+      wa: 'Hola, quiero consultar por anteojos para chicos.'
+    }
+  };
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.uso__tab'));
+  var panel = document.getElementById('uso-panel');
+  function elegir(tab, foco) {
+    var u = USOS[tab.getAttribute('data-uso')];
+    tabs.forEach(function (t) { var on = t === tab; t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1; });
+    panel.setAttribute('aria-labelledby', tab.id);
+    panel.querySelector('[data-uso-title]').textContent = u.titulo;
+    panel.querySelector('[data-uso-text]').textContent = u.texto;
+    var ul = panel.querySelector('[data-uso-list]');
+    ul.innerHTML = '';
+    u.items.forEach(function (it) { var li = document.createElement('li'); li.innerHTML = CHECK; var s = document.createElement('span'); s.textContent = it; li.appendChild(s); ul.appendChild(li); });
+    panel.querySelector('[data-uso-cta]').href = waUrl(u.wa);
+    if (foco) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { elegir(tab, false); });
+    tab.addEventListener('keydown', function (e) {
+      var n = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? i + 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+      if (n === null) return;
+      e.preventDefault();
+      elegir(tabs[(n + tabs.length) % tabs.length], true);
+    });
+  });
+
+  /* ---- Video del recorrido ---- */
+  var vid = document.getElementById('recorrido'), vbtn = document.getElementById('recorrido-toggle');
+  function vEstado() {
+    vbtn.classList.toggle('is-paused', vid.paused);
+    vbtn.setAttribute('aria-label', vid.paused ? 'Reproducir el video' : 'Pausar el video');
+  }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { vid.removeAttribute('autoplay'); vid.pause(); }
+  vbtn.addEventListener('click', function () { if (vid.paused) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } else { vid.pause(); } });
+  vid.addEventListener('play', vEstado); vid.addEventListener('pause', vEstado);
+  vEstado();
+
+  /* ---- Cartel de prueba visual con lente ---- */
+  var chart = document.getElementById('cartel');
+  var sheet = chart.querySelector('.chart__sheet');
+  if (window.CSS && CSS.supports && CSS.supports('width', '1cqw') && CSS.supports('clip-path', 'circle(10px at 0 0)')) {
+    chart.querySelector('.chart__rows--blur').innerHTML = chart.querySelector('.chart__rows--sharp').innerHTML;
+    chart.classList.add('is-live');
+    var tactil = window.matchMedia('(hover: none)').matches;
+    chart.querySelector('[data-chart-caption]').textContent = tactil
+      ? 'Así cambia la vista con la graduación correcta.'
+      : 'Pasá el cursor por el cartel: así cambia la vista con la graduación correcta.';
+
+    var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pos = { x: 0, y: 0 }, meta = { x: 0, y: 0 }, mano = false, visible = true, t0 = performance.now(), raf = 0, listo = false;
+    function deriva(ms) {
+      var r = sheet.getBoundingClientRect(), t = ms / 1000;
+      meta.x = r.width * (0.5 + 0.3 * Math.sin(t * 0.55));
+      meta.y = r.height * (0.47 + 0.36 * Math.sin(t * 0.38 + 1.2));
+    }
+    function pintar() {
+      sheet.style.setProperty('--lx', pos.x.toFixed(1) + 'px');
+      sheet.style.setProperty('--ly', pos.y.toFixed(1) + 'px');
+    }
+    function cuadro(ms) {
+      raf = 0;
+      if (!mano && !quieto) deriva(ms - t0);
+      if (!listo) { pos.x = meta.x; pos.y = meta.y; listo = true; }
+      pos.x += (meta.x - pos.x) * 0.14;
+      pos.y += (meta.y - pos.y) * 0.14;
+      pintar();
+      var lejos = Math.abs(meta.x - pos.x) + Math.abs(meta.y - pos.y) > 0.4;
+      if (visible && ((!quieto && !mano) || lejos)) raf = requestAnimationFrame(cuadro);
+    }
+    function andar() { if (!raf) raf = requestAnimationFrame(cuadro); }
+    function seguir(e) {
+      var r = sheet.getBoundingClientRect();
+      mano = true;
+      meta.x = e.clientX - r.left; meta.y = e.clientY - r.top;
+      andar();
+    }
+    function soltar() { mano = false; andar(); }
+    sheet.addEventListener('pointermove', seguir);
+    sheet.addEventListener('pointerdown', seguir);
+    sheet.addEventListener('pointerleave', soltar);
+    sheet.addEventListener('pointercancel', soltar);
+    sheet.addEventListener('pointerup', function (e) { if (e.pointerType !== 'mouse') soltar(); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) andar(); }).observe(sheet);
+    }
+    // Posición inicial: sobre las dos primeras filas.
+    var r0 = sheet.getBoundingClientRect();
+    meta.x = r0.width * 0.5; meta.y = r0.height * 0.3;
+    andar();
+  }
+})();
+</script>
+</body>
+</html>
